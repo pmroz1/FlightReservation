@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="FlightReservation.API/FlightReservation.API.csproj" />
+  <Project Path="FlightReservation.Application/FlightReservation.Application.csproj" />
+  <Project Path="FlightReservation.Domain/FlightReservation.Domain.csproj" />
+  <Project Path="FlightReservation.Infrastructure/FlightReservation.Infrastructure.csproj" />
+  <Project Path="FlightReservation.IntegrationTests/FlightReservation.IntegrationTests.csproj" />
+  <Project Path="FlightReservation.UnitTests/FlightReservation.UnitTests.csproj" />
+</Solution>
